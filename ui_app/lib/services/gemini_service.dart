@@ -3,7 +3,7 @@ import 'package:http/http.dart' as http;
 import 'package:ui_app/models/chat_message.dart';
 
 class GeminiService {
-  static const String apiKey = 'AIzaSyAxDY_Rj2u_Cy539rqYjHfx3wX9yDX9BMk';
+  static const String apiKey = '';
   static const String apiUrl =
       'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent';
 
